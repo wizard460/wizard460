@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bulk Image Downloader</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📥 Bulk Image Downloader</h1>
+      <p class="subtitle">Select images to download</p>
+    </header>
+
+    <div class="controls">
+      <button id="scanBtn" class="btn btn-primary">🔍 Scan Page</button>
+      <button id="selectAllBtn" class="btn btn-secondary" disabled>✓ Select All</button>
+      <button id="deselectAllBtn" class="btn btn-secondary" disabled>✗ Deselect All</button>
+    </div>
+
+    <div id="status" class="status"></div>
+
+    <div id="imageCount" class="image-count"></div>
+
+    <div id="imageContainer" class="image-container">
+      <p class="placeholder">Click "Scan Page" to find images</p>
+    </div>
+
+    <div class="download-section">
+      <button id="downloadBtn" class="btn btn-download" disabled>
+        ⬇️ Download Selected (<span id="selectedCount">0</span>)
+      </button>
+    </div>
+  </div>
+
+  <script src="scripts/popup.js"></script>
+</body>
+</html>
